@@ -69,8 +69,7 @@ To become a skilled **Java Full Stack Developer** and contribute to innovative s
 ---
 
 ## 📫 Connect With Me
-- GitHub: *You are here 🙂*
-- LinkedIn: *(Add your LinkedIn profile link)*
+- LinkedIn: *www.linkedin.com/in/bhagyashree-awate-016a50310*
 
 ---
 
